@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A3A21">
+  <title>Depot Gito Surabaya | Penyetan Bebek &amp; Ayam</title>
+  <meta name="description" content="Depot Gito Surabaya: penyetan bebek, ayam, lele dan lauk lengkap. Cabang Kedungdoro dan Wonorejo. Pesan lewat WhatsApp atau GoFood.">
+  <link rel="icon" href="images/logo-gito.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigasi melayang (muncul saat scroll) -->
+  <div class="sticky" id="sticky">
+    <div class="container sticky-in">
+      <a href="#beranda" class="brand brand-sm">
+        <span class="logo logo-sm"><img src="images/logo-gito.jpg" alt="Logo Depot Gito Surabaya"></span>
+        <span class="brand-sm-text">Gito Surabaya</span>
+      </a>
+      <nav class="sticky-links" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#menu">Menu</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#cabang">Cabang</a>
+      </nav>
+      <a href="#pesan" class="cart-btn" aria-label="Lihat pesanan">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 7h12l-1 12H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span>Pesanan</span>
+        <b class="cart-count" id="cartCount">0</b>
+      </a>
+    </div>
+  </div>
+
+  <!-- Bar atas -->
+  <div class="topbar">
+    <span>Dua cabang di Surabaya: Kedungdoro &amp; Wonorejo</span>
+    <a href="https://wa.me/6282333382720">Pesan via WhatsApp 0823-3338-2720</a>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero" id="beranda">
+    <svg class="leaf leaf-1" aria-hidden="true" viewBox="0 0 100 100"><path d="M50 4C20 22 8 52 22 92c32-6 62-32 56-78C68 8 58 4 50 4z"/></svg>
+    <svg class="leaf leaf-2" aria-hidden="true" viewBox="0 0 100 100"><path d="M50 4C20 22 8 52 22 92c32-6 62-32 56-78C68 8 58 4 50 4z"/></svg>
+
+    <div class="container">
+      <nav class="nav">
+        <a href="#beranda" class="brand">
+          <span class="logo"><img src="images/logo-gito.jpg" alt="Logo Depot Gito Surabaya"></span>
+          <span class="brand-text">
+            <small>DEPOT</small>
+            <strong>Gito Surabaya</strong>
+          </span>
+        </a>
+        <div class="nav-links">
+          <a href="#beranda">Beranda</a>
+          <a href="#menu">Menu</a>
+          <a href="#keunggulan">Keunggulan</a>
+          <a href="#cabang">Cabang</a>
+          <a class="btn btn-gold" href="https://wa.me/6282333382720">Pesan Sekarang</a>
+        </div>
+      </nav>
+
+      <div class="hero-body">
+        <div class="hero-text">
+          <span class="eyebrow">DEPOT PENYETAN · SURABAYA</span>
+          <h1>Penyetan Bebek &amp; Ayam yang <span class="gold">Bikin Nagih</span></h1>
+          <p>Bebek, ayam, lele sampai rempelo ati, lengkap dengan lauk pendamping favorit. Harga bersahabat, dua cabang di Surabaya, siap menemani makan siang dan malam Anda.</p>
+          <div class="btn-row">
+            <a class="btn btn-red" href="#menu">Pilih &amp; Pesan Menu</a>
+            <a class="btn btn-outline-gold" href="https://wa.me/6282333382720">Pesan via WhatsApp</a>
+          </div>
+          <div class="btn-row">
+            <a class="chip" href="https://www.instagram.com/depotgito?dmpr=MW0zcTJ1d3Nzcjd1" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#F4C514"/></svg>
+              @depotgito
+            </a>
+            <a class="chip" href="https://gofood.link/a/AdfqdGQ" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 7h12l-1 12H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+              GoFood Wonorejo
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" id="heroVisual">
+          <!-- Foto hero: images/bebek.jpg (otomatis menimpa placeholder bila ada) -->
+          <div class="photo-wrap">
+            <div class="photo-slot">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="12" cy="12" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>
+              <strong>[FOTO BEBEK PENYET]</strong>
+              <span>Simpan foto di images/bebek.jpg</span>
+            </div>
+            <img class="hero-photo" src="images/bebek.jpg" alt="Bebek goreng penyet dengan sambal dan lalapan, Depot Gito Surabaya" onerror="this.remove()">
+          </div>
+          <div class="float float-price">
+            <small>BEBEK BESAR</small>
+            <strong>Rp 26.000</strong>
+          </div>
+          <div class="float float-branch">
+            <small>TERSEDIA DI</small>
+            <strong>2 Cabang Surabaya</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Pilihan utama -->
+  <section class="container featured">
+    <article class="card">
+      <small>PILIHAN UTAMA</small>
+      <h3>Bebek Besar</h3>
+      <p>Porsi bebek paling puas untuk Anda yang lapar berat.</p>
+      <strong>Rp 26.000</strong>
+      <button type="button" class="add-btn" data-add="bebek-besar">+ Tambah ke pesanan</button>
+    </article>
+    <article class="card">
+      <small>PILIHAN UTAMA</small>
+      <h3>Bebek Biasa</h3>
+      <p>Ukuran pas untuk makan siang yang nikmat dan hemat.</p>
+      <strong>Rp 22.000</strong>
+      <button type="button" class="add-btn" data-add="bebek-biasa">+ Tambah ke pesanan</button>
+    </article>
+    <article class="card">
+      <small>PILIHAN UTAMA</small>
+      <h3>Ayam</h3>
+      <p>Ayam penyet klasik, teman setia nasi hangat dan sambal.</p>
+      <strong>Rp 22.000</strong>
+      <button type="button" class="add-btn" data-add="ayam">+ Tambah ke pesanan</button>
+    </article>
+  </section>
+
+  <!-- Menu + pembuat pesanan -->
+  <section class="container section" id="menu">
+    <div class="section-head">
+      <span class="kicker">DAFTAR MENU</span>
+      <h2>Pilih &amp; <span class="green">Pesan Menu</span></h2>
+      <p>Tekan tombol + untuk menyusun pesanan, lalu kirim ke WhatsApp. Mulai dari Rp 1.000 untuk pelengkap.</p>
+    </div>
+    <div class="menu-wrap">
+      <div class="menu-panel">
+        <div class="menu-tools">
+          <div class="tabs" role="tablist">
+            <button type="button" class="tab active" data-tab="makanan" role="tab" aria-selected="true">Makanan</button>
+            <button type="button" class="tab" data-tab="minuman" role="tab" aria-selected="false">Minuman</button>
+          </div>
+          <label class="search">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <span class="sr-only">Cari menu</span>
+            <input type="search" id="menuSearch" placeholder="Cari menu, misal: bebek" autocomplete="off">
+          </label>
+        </div>
+        <div class="menu-list" id="menuList"></div>
+        <p class="menu-empty" id="menuEmpty" hidden>Menu tidak ditemukan. Coba kata lain.</p>
+      </div>
+
+      <div class="menu-side">
+        <aside class="order" id="pesan" aria-label="Pesanan Anda">
+          <div class="order-head">
+            <h3>Pesanan Anda</h3>
+            <button type="button" class="link-btn" id="clearCart">Kosongkan</button>
+          </div>
+          <p class="order-empty" id="orderEmpty">Belum ada pesanan. Tekan <b>+</b> pada menu untuk menambah.</p>
+          <ul class="order-lines" id="orderLines"></ul>
+          <div class="order-total"><span>Total</span><strong id="orderTotal">Rp 0</strong></div>
+          <fieldset class="branch-pick">
+            <legend>Pesan untuk cabang</legend>
+            <label class="pill"><input type="radio" name="cabang" value="Kedungdoro" checked><span>Kedungdoro</span></label>
+            <label class="pill"><input type="radio" name="cabang" value="Wonorejo"><span>Wonorejo</span></label>
+          </fieldset>
+          <p class="order-hint" id="orderHint"></p>
+          <a class="btn btn-red btn-block" id="waOrder" href="https://wa.me/6282333382720" target="_blank" rel="noopener">Tanya via WhatsApp</a>
+          <a class="gofood-link" id="gofoodLink" href="https://gofood.link/a/AdfqdGQ" target="_blank" rel="noopener" hidden>Cabang Wonorejo juga bisa pesan antar lewat GoFood</a>
+        </aside>
+
+        <figure class="menu-poster">
+          <button type="button" class="poster-btn" id="posterBtn" aria-label="Perbesar daftar menu resmi">
+            <img src="images/menu-gito.jpg" alt="Daftar menu resmi Depot Gito Surabaya">
+            <span class="zoom-hint">Klik untuk memperbesar</span>
+          </button>
+          <figcaption>Daftar menu resmi Depot Gito Surabaya</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Keunggulan -->
+  <section class="why" id="keunggulan">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker gold">KENAPA DEPOT GITO</span>
+        <h2>Makan Enak, <span class="gold">Tanpa Ribet</span></h2>
+      </div>
+      <div class="why-grid">
+        <article class="why-card">
+          <span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9h13v4a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3v3M12 3v3"/></svg></span>
+          <h3>Pilihan Lauk Lengkap</h3>
+          <p>Bebek, ayam, lele, rempelo ati, sampai pelengkap seperti tempe, tahu, terong, dan pete.</p>
+        </article>
+        <article class="why-card">
+          <span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1 1-1.7 2.5-1.7s2.5.7 2.5 1.7-1 1.5-2.5 1.9-2.5.9-2.5 2 1 1.8 2.5 1.8 2.5-.8 2.5-1.8"/></svg></span>
+          <h3>Harga Bersahabat</h3>
+          <p>Lauk pelengkap mulai Rp 1.000. Nikmati makan kenyang tanpa menguras dompet.</p>
+        </article>
+        <article class="why-card">
+          <span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <h3>Dua Cabang Strategis</h3>
+          <p>Kunjungi kami di Kedungdoro atau Wonorejo, Surabaya, mana yang paling dekat dengan Anda.</p>
+        </article>
+        <article class="why-card">
+          <span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1 1 21 12z"/><path d="M9 9.5c.5 2.5 2.5 4.5 5 5l1.2-1.2-2-1-1 .7c-.8-.4-1.6-1.2-2-2l.7-1-1-2L9 9.5z"/></svg></span>
+          <h3>Pesan Lewat WhatsApp &amp; GoFood</h3>
+          <p>Susun pesanan di website lalu kirim ke 0823-3338-2720, atau pesan antar lewat GoFood untuk cabang Wonorejo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cabang -->
+  <section class="container section" id="cabang">
+    <div class="section-head">
+      <span class="kicker">LOKASI KAMI</span>
+      <h2>Temukan <span class="green">Cabang Terdekat</span></h2>
+    </div>
+    <div class="branches">
+      <article class="branch branch-red">
+        <small class="red">CABANG 1</small>
+        <h3>Depot Gito Kedungdoro</h3>
+        <span class="status" data-branch="Kedungdoro"><i class="dot"></i><span class="st-text">Memeriksa jam buka...</span></span>
+        <p class="addr">Jl. Kedung Doro No.157, Sawahan, Surabaya 60251</p>
+        <p class="hours">Jam buka: 18.00 - 01.00 WIB</p>
+        <div class="btn-row">
+          <a class="btn btn-green" href="https://maps.app.goo.gl/sMuxjHkNZFHi6irk8?g_st=aw" target="_blank" rel="noopener">Buka di Google Maps</a>
+          <a class="btn btn-outline-green" href="https://wa.me/6282333382720">Hubungi</a>
+        </div>
+      </article>
+      <article class="branch branch-green">
+        <small class="green">CABANG 2</small>
+        <h3>Depot Gito Wonorejo</h3>
+        <span class="status" data-branch="Wonorejo"><i class="dot"></i><span class="st-text">Memeriksa jam buka...</span></span>
+        <p class="addr">Jl. Wonorejo No. 130, Surabaya</p>
+        <p class="hours">Jam buka: 13.00 - 21.00 WIB</p>
+        <div class="btn-row">
+          <a class="btn btn-green" href="https://www.google.com/maps/search/?api=1&amp;query=Depot+Gito+Wonorejo+Surabaya" target="_blank" rel="noopener">Buka di Google Maps</a>
+          <a class="btn btn-outline-green" href="https://wa.me/6282333382720">Hubungi</a>
+          <a class="btn btn-red" href="https://gofood.link/a/AdfqdGQ" target="_blank" rel="noopener">Pesan di GoFood</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="container cta-wrap">
+    <div class="cta">
+      <svg class="leaf leaf-cta" aria-hidden="true" viewBox="0 0 100 100"><path d="M50 4C20 22 8 52 22 92c32-6 62-32 56-78C68 8 58 4 50 4z"/></svg>
+      <div class="cta-text">
+        <h2>Lapar? Yuk, Mampir ke Depot Gito</h2>
+        <p>Pesan lewat WhatsApp atau ikuti kabar terbaru kami di Instagram.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="https://wa.me/6282333382720">Pesan via WhatsApp</a>
+        <a class="btn btn-outline-white" href="https://www.instagram.com/depotgito?dmpr=MW0zcTJ1d3Nzcjd1" target="_blank" rel="noopener">Instagram @depotgito</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo logo-lg"><img src="images/logo-gito.jpg" alt="Logo Depot Gito Surabaya"></span>
+        <small>DEPOT</small>
+        <strong>Gito Surabaya</strong>
+        <em>Terima Kasih Atas Kunjungan Anda</em>
+      </div>
+      <div class="footer-col">
+        <b>Kedungdoro</b>
+        <span>Jl. Kedung Doro No.157, Surabaya</span>
+        <span>18.00 - 01.00 WIB</span>
+        <b class="mt">Wonorejo</b>
+        <span>Jl. Wonorejo No. 130, Surabaya</span>
+        <span>13.00 - 21.00 WIB</span>
+      </div>
+      <div class="footer-col">
+        <b>Hubungi Kami</b>
+        <a href="https://wa.me/6282333382720">WhatsApp 0823-3338-2720</a>
+        <a href="https://www.instagram.com/depotgito?dmpr=MW0zcTJ1d3Nzcjd1" target="_blank" rel="noopener">Instagram @depotgito</a>
+        <a href="https://maps.app.goo.gl/sMuxjHkNZFHi6irk8?g_st=aw" target="_blank" rel="noopener">Google Maps</a>
+        <a href="https://gofood.link/a/AdfqdGQ" target="_blank" rel="noopener">GoFood Wonorejo</a>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year">2026</span> Depot Gito Surabaya. Semua hak dilindungi.</div>
+  </footer>
+
+  <!-- Elemen interaktif -->
+  <button type="button" class="to-top" id="toTop" aria-label="Kembali ke atas">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Tutup">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img src="images/menu-gito.jpg" alt="Daftar menu resmi Depot Gito Surabaya, ukuran besar">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
